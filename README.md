@@ -2,13 +2,13 @@
 
 # Robin Torp
 
-### Junior Software Developer
+### Junior Web Developer
 
-**Full-Stack Development · Software Engineering · Problem Solving**
+**Full-Stack Development · Problem Solving**
 
 Based in Karlstad, Sweden
 
-I'm a software developer with a background in full-stack web development and an interest in building reliable, maintainable applications.
+I'm a web developer with a professional degree in full-stack web development and an interest in building reliable, maintainable applications.
 
 Currently gaining professional experience while continuing to explore new technologies through independent projects.
 
@@ -20,7 +20,7 @@ Currently gaining professional experience while continuing to explore new techno
 
 ## About Me
 
-I'm a junior software developer with experience in frontend and backend development, databases, and modern development workflows.
+I'm a junior web developer with experience in frontend and backend development, databases, and modern development workflows.
 
 I enjoy working across different parts of an application, from creating user interfaces to understanding the systems and infrastructure behind them.
 
